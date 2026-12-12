@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="zh" dir="ltr"><head><title>20261202</title><meta charset="utf-8"/><link rel="preload" href="../../index-5a23ce28.css" as="style"/><link rel="preload" href="../../prescript-2bfc6315.js" as="script"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="沧海巨浪"/><meta property="og:title" content="20261202"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="20261202"/><meta name="twitter:description" content="2026-12-02（周三）复盘 · 退潮次日修复：涨停 89、跌停 1、中位 +0.90%，钱全去了华为算力 数据口径：个股 Tushare daily、指数 index_daily 的原始成交额为千元，统一折亿元；涨停/跌停用 stk_limit + daily 逐票复核（limit_list_d 今日漏记 4 只涨停、1 只跌停）；炸板用 limit_list_d Z 池；龙虎榜金额以元计，折亿元。板块中位/广度来自同日 intraday_analysis 截面，截面口径与收盘全市场不同，已在行内标注。 执行口径：当日实际成交与账户收益未核实（data/execution/2026120..."/><meta property="og:description" content="2026-12-02（周三）复盘 · 退潮次日修复：涨停 89、跌停 1、中位 +0.90%，钱全去了华为算力 数据口径：个股 Tushare daily、指数 index_daily 的原始成交额为千元，统一折亿元；涨停/跌停用 stk_limit + daily 逐票复核（limit_list_d 今日漏记 4 只涨停、1 只跌停）；炸板用 limit_list_d Z 池；龙虎榜金额以元计，折亿元。板块中位/广度来自同日 intraday_analysis 截面，截面口径与收盘全市场不同，已在行内标注。 执行口径：当日实际成交与账户收益未核实（data/execution/2026120..."/><meta property="og:image:alt" content="2026-12-02（周三）复盘 · 退潮次日修复：涨停 89、跌停 1、中位 +0.90%，钱全去了华为算力 数据口径：个股 Tushare daily、指数 index_daily 的原始成交额为千元，统一折亿元；涨停/跌停用 stk_limit + daily 逐票复核（limit_list_d 今日漏记 4 只涨停、1 只跌停）；炸板用 limit_list_d Z 池；龙虎榜金额以元计，折亿元。板块中位/广度来自同日 intraday_analysis 截面，截面口径与收盘全市场不同，已在行内标注。 执行口径：当日实际成交与账户收益未核实（data/execution/2026120..."/><meta property="og:image" content="https://chenyang1999.github.io/chzl-kg/static/og-image.png"/><meta property="og:image:url" content="https://chenyang1999.github.io/chzl-kg/static/og-image.png"/><meta name="twitter:image" content="https://chenyang1999.github.io/chzl-kg/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="chenyang1999.github.io/chzl-kg"/><meta property="og:url" content="https://chenyang1999.github.io/chzl-kg/投研交易/复盘记录/20261202"/><meta property="twitter:url" content="https://chenyang1999.github.io/chzl-kg/投研交易/复盘记录/20261202"/><link rel="icon" href="../../static/icon.png"/><meta name="description" content="2026-12-02（周三）复盘 · 退潮次日修复：涨停 89、跌停 1、中位 +0.90%，钱全去了华为算力 数据口径：个股 Tushare daily、指数 index_daily 的原始成交额为千元，统一折亿元；涨停/跌停用 stk_limit + daily 逐票复核（limit_list_d 今日漏记 4 只涨停、1 只跌停）；炸板用 limit_list_d Z 池；龙虎榜金额以元计，折亿元。板块中位/广度来自同日 intraday_analysis 截面，截面口径与收盘全市场不同，已在行内标注。 执行口径：当日实际成交与账户收益未核实（data/execution/2026120..."/><meta name="generator" content="Quartz"/><link href="../../index-5a23ce28.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-735924e0.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-589c1cea.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-bbc3f7c0.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-2911f5d1.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-e427079e.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-53b25b2b.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-c93c6a44.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-8a06014f.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-77d6a441.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-6ee21cee.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-1ea6ad18.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-34bdfded.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-788c9ca3.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-642859cd.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-4abc06bd.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-274a3dfe.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-94cb6c84.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-58d5ff56.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../component-7262b5a7.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../static/resource-style-11d41004.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../static/resource-style-26a99b87.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../static/resource-style-a5c806d2.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../static/resource-style-6bd36952.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../static/resource-style-9857b007.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../static/resource-style-d3a1a224.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../../prescript-2bfc6315.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../../static/contentIndex.json").then(data => data.json())</script><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted%20Grotesk%3Awght%40400%3B700&amp;family=Source%20Sans%20Pro%3Aital%2Cwght%400%2C400%3B0%2C600%3B1%2C400%3B1%2C600&amp;family=IBM%20Plex%20Mono%3Awght%40400%3B600&amp;display=swap"/></head><body data-slug="投研交易/复盘记录/20261202" data-basepath="/chzl-kg"><div id="quartz-root" class="page" data-frame="default"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="../..">沧海巨浪</a></h2><div class="mobile-only"><div class="spacer"></div></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 0.5rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button" aria-label="搜索" aria-expanded="false"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>搜索</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="搜索内容..." placeholder="搜索内容..."/><div class="search-layout" data-preview="true" data-field-priority="[&quot;title&quot;,&quot;content&quot;,&quot;tags&quot;]"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode" aria-label="暗色模式"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="暗色模式"><title>暗色模式</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="亮色模式"><title>亮色模式</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode" aria-label="阅读模式"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="阅读模式"><title>阅读模式</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer nav-files-container" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a2, b2) => {\n    if (!a2.isFolder &amp;&amp; !b2.isFolder || a2.isFolder &amp;&amp; b2.isFolder) {\n      return (a2.displayName || \&quot;\&quot;).localeCompare(b2.displayName || \&quot;\&quot;, void 0, {\n        numeric: true,\n        sensitivity: \&quot;base\&quot;\n      });\n    }\n    if (!a2.isFolder &amp;&amp; b2.isFolder) {\n      return 1;\n    }\n    return -1;\n  }&quot;,&quot;filterFn&quot;:&quot;(node) => node.slugSegment !== \&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;(node) => {\n    return node;\n  }&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-724" aria-label="探索"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>探索</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-724" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#" class="nav-file-title tree-item-self"></a></li></template><template id="template-folder"><li><div class="folder-container nav-folder-title tree-item-self"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon nav-folder-collapse-indicator collapse-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content tree-item-children"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../投研交易/">投研交易</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../投研交易/复盘记录/">复盘记录</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>20261202</a></div></nav><h1 class="article-title">20261202</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-03T00:30:47.000Z">2026年12月03日</time><span>31分钟阅读</span></p></div></div><article class="popover-hint"><div class="markdown-preview-view markdown-rendered"><h1 id="2026-12-02周三复盘--退潮次日修复涨停-89跌停-1中位-090钱全去了华为算力">2026-12-02（周三）复盘 · 退潮次日修复：涨停 89、跌停 1、中位 +0.90%，钱全去了华为算力<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2026-12-02周三复盘--退潮次日修复涨停-89跌停-1中位-090钱全去了华为算力" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<blockquote>
+<p>数据口径：个股 <code>Tushare daily</code>、指数 <code>index_daily</code> 的原始成交额为千元，统一折亿元；涨停/跌停用 <code>stk_limit + daily</code> 逐票复核（<code>limit_list_d</code> 今日漏记 4 只涨停、1 只跌停）；炸板用 <code>limit_list_d</code> Z 池；龙虎榜金额以元计，折亿元。板块中位/广度来自同日 <code>intraday_analysis</code> 截面，截面口径与收盘全市场不同，已在行内标注。<br/>
+执行口径：<strong>当日实际成交与账户收益未核实</strong>（<code>data/execution/20261202</code> 不存在，watcher 全天 407 次报错）。文中”触价情景收益”是价格代算，不是成交收益。<br/>
+观察池：今日 16 只 &lt; 20，<strong>统计意义弱</strong>，已另列 12/01 遗留 34 只作 T+1 对照。</p>
+</blockquote>
+<h2 id="结论先说">结论先说<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#结论先说" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li><strong>今天是退潮次日的全面修复，预案的整体画面读反了。</strong> 上涨 3803 / 下跌 1598（中位 +0.90%）、涨停 <strong>89</strong>、跌停 <strong>1</strong>、炸板率 36.9%→<strong>25.4%</strong>、昨日涨停池 65 只今中位 <strong>+2.23%</strong>、翻红 63.1%。12/1 刚判”退潮第 1 天”，12/2 就修复——<strong>一天的退潮不能当趋势</strong>。</li>
+<li><strong>方向选错，不是环境选错。</strong> 预案唯一执行线是稀土：000831 +3.36%（收 44.95）、600111 -0.31%（收 35.72）、600259 -2.60%、600206 -0.69%，板块涨停只有 1-2 家。而今日真正的钱在<strong>华为算力/昇腾</strong>：拓维 +10.00%（5 板、封单 4.59 亿、0 开板）、证通 +10.01%（6 板）、常山 +10.01%（一字 5 板、封单 12.75 亿）、光迅 +10.00%（4 板）。<strong>这四只全在 watch_pool，权重 0。</strong></li>
+<li><strong>两池同口径</strong>：观察池 16 只等权 <strong>+3.93%</strong>（中位 +3.62%、11 只红、5 只涨停），执行池 0 成交（实际 0%），<strong>missed_alpha = 3.93pp</strong>；若按触价情景代算，执行池 2 只 <strong>+2.50%</strong>，仍落后观察池 1.44pp。</li>
+<li><strong>条件单按设计工作，这次救的不是钱，是纪律。</strong> 两只票都在买区被触达，但预案并列条件”稀土前排两只红盘”从未成立 → 按规则不成交。机械按买区价买：000831 +3.05%、600111 +1.94%。<strong>没亏，但也没吃到。</strong></li>
+<li><strong>P2 11:30 把两只稀土判成”当日证伪/放弃”，下午两只都被价格打脸</strong>（000831 日内高 46.50、600111 收回买区）。方向识别对（“钱不在稀土在算力”），定性过头。</li>
+<li><strong>比判断错误更严重的是执行链。</strong> watcher 按 <code>data/runtime/watchlist_plan_20261202.json</code> 找预案（真实路径 <code>data/plans/</code>），全天 407 次报错，两票真实触价、<strong>零订单、零事件落盘</strong>。P1 又一次 <code>timeout_no_amendment</code>（第 N 日）。</li>
+<li><strong>错题本 5 条，4 条是复发</strong>，其中”用单日资金否决多日方向”是 11/27 原案的同款。D1 今日 applied 了 12/01 的四条（“触价≠入场”确实执行了），但 <strong>11/27 那条不在 applied 清单，D1 自述”未读错题目录”</strong> —— 快回路仍有断点。</li>
+</ol>
+<hr/>
+<h2 id="一市场总结全市场不只看自己的池">一、市场总结（全市场，不只看自己的池）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#一市场总结全市场不只看自己的池" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="11-指数与成交">1.1 指数与成交<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#11-指数与成交" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>指数</th><th>收盘</th><th>涨跌</th><th>成交(亿)</th></tr></thead><tbody><tr><td>上证指数 000001.SH</td><td>3667.76</td><td>+0.40%</td><td>8354.37</td></tr><tr><td>深证成指 399001.SZ</td><td>11062.43</td><td>+0.55%</td><td>5131.49</td></tr><tr><td>创业板指 399006.SZ</td><td>2484.30</td><td>+0.62%</td><td>2119.98</td></tr><tr><td>沪深300 000300.SH</td><td>4076.09</td><td>-0.15%</td><td>4824.26</td></tr><tr><td>科创50 000688.SH</td><td>1397.74</td><td>+1.90%</td><td>1168.04</td></tr><tr><td>北证50 899050.BJ</td><td>879.99</td><td>+2.53%</td><td>167.35</td></tr></tbody></table></div>
+<p>沪深 A 股成交 <strong>18,349 亿元</strong>，较 12/1 的 19,175 亿少 <strong>826 亿</strong>。缩量上涨、科创/北证领涨、沪深300 反而微跌——<strong>这是一次小盘+科技的修复，不是权重驱动的普涨</strong>。</p>
+<h3 id="12-广度与涨跌停用分布替代涨跌停计数">1.2 广度与涨跌停（用分布替代涨跌停计数）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#12-广度与涨跌停用分布替代涨跌停计数" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>全 A：上涨 <strong>3803</strong> / 下跌 <strong>1598</strong> / 平 <strong>174</strong>，涨跌比 <strong>2.38</strong>，中位 <strong>+0.90%</strong>（12/1 是 1533/3904、中位 -1.10%）。</li>
+<li>涨停 <strong>89</strong>（<code>stk_limit</code> 复核；<code>limit_list_d</code> 85 漏 4、XTick 15:00 截面 89）；跌停 <strong>1</strong>（300663 科蓝软件 -19.95%，close<span class="text-highlight">low</span>跌停价封死，<code>limit_list_d</code> D 未记录）；炸板 <strong>29</strong>，炸板率 <strong>25.4%</strong>（前值 36.9%），封板率 <strong>75.4%</strong>（前值 63.1%）。</li>
+<li><strong>口径分歧已登记</strong>：连板网写”跌停 0”，本地复核是 1 只。网站漏记这只，不改我们的数。</li>
+</ul>
+<h3 id="13-连板天梯与晋级情绪唯一硬指标">1.3 连板天梯与晋级（情绪唯一硬指标）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#13-连板天梯与晋级情绪唯一硬指标" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>高度</th><th>只数</th><th>个股</th></tr></thead><tbody><tr><td>6 板</td><td>1</td><td>证通电子（13:15 首封、全天开板 6 次、封单 605 万——弱）</td></tr><tr><td>5 板</td><td>2</td><td>常山北明（一字，封单 12.75 亿）、拓维信息（11:27 首封、0 开板、封单 4.59 亿）</td></tr><tr><td>4 板</td><td>2</td><td>光迅科技（09:43 首封、炸 1 次）、天创股份</td></tr><tr><td>3 板</td><td>1</td><td>黑芝麻（一字附近，封单 3.04 亿、开板 4 次）</td></tr><tr><td>2 板</td><td>6</td><td>红太阳、中原环保、波导股份、西昌电力、北矿科技、香飘飘</td></tr><tr><td>首板</td><td>73</td><td>神州数码、深圳华强、四川长虹、华工科技等</td></tr></tbody></table></div>
+<ul>
+<li>连板总数 <strong>12</strong>（前值 23）、最高板 <strong>6</strong>（前值 5）。</li>
+<li><strong>晋级率：昨日连板 23 → 今日晋级 6 = 26.1%</strong>（常山北明、黑芝麻、证通电子、拓维信息、光迅科技、天创股份）。26% 是修复后正常水平，不是退潮（12/1 是 10.1%）。</li>
+<li><strong>高度结构的质量在分化</strong>：封单 12.75 亿的常山（一字）> 4.59 亿的拓维 > 4.23 亿的光迅 >> 605 万的证通（6 板最水）。明日看的是拓维/常山能不能接力，不是证通的第 7 板。</li>
+</ul>
+<h3 id="14-昨日涨停池今日表现接力赚钱效应">1.4 昨日涨停池今日表现（接力赚钱效应）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#14-昨日涨停池今日表现接力赚钱效应" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>12/1 涨停池 65 只 → 今日均值 <strong>+2.53%</strong>、中位 <strong>+2.23%</strong>、翻红 <strong>41/65=63.1%</strong>、再涨停 <strong>12 只</strong>、跌停 <strong>0</strong>。</li>
+<li>最惨：新大正 -4.94%、建设工业 -4.02%、四环生物 -3.92%、星光股份 -3.62%、华远控股 -3.55%。</li>
+<li>连板网口径”昨涨停今表现 2.7%/中位 2.0%/翻红 62%“与本地一致。<strong>昨日追板今天整体是赚钱的</strong>——这直接否掉了”退潮第 2 天只能防守”的默认剧本。</li>
+</ul>
+<h3 id="15-亏钱效应炸板大面跌停">1.5 亏钱效应：炸板、大面、跌停<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#15-亏钱效应炸板大面跌停" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>炸板票（成交额前 6）</th><th>收盘</th><th>开板次数</th><th>成交(亿)</th></tr></thead><tbody><tr><td>深南电路</td><td>+6.83%</td><td>3</td><td>49.91</td></tr><tr><td>烽火通信</td><td>+9.12%</td><td>3</td><td>42.45</td></tr><tr><td>中国卫星</td><td>+5.55%</td><td>1</td><td>33.81</td></tr><tr><td>绿盟科技</td><td>+16.80%</td><td>9</td><td>32.03</td></tr><tr><td>西部材料</td><td>+7.29%</td><td>1</td><td>24.28</td></tr><tr><td>宏和科技</td><td>+6.06%</td><td>1</td><td>23.20</td></tr></tbody></table></div>
+<ul>
+<li><strong>趋势大面 6 只</strong>：*ST赛为 -8.93%、嘉和美康 -8.23%、*ST天宜 -7.80%、华升股份 -7.78%、歌尔股份 -7.75%、兴欣新材 -7.45%。多为个股事件/高位补跌，不是主线杀跌。</li>
+<li><strong>打板大面 1 只</strong>：众望布艺 -2.05%（炸板后回落，程度轻微）。</li>
+<li><strong>跌停 1 只</strong>：科蓝软件 -19.95%（复牌 ST 类个股事件，不在题材链上）。</li>
+<li>亏钱效应整体很轻：炸板 29 只里收盘仍在 +5% 以上的占多数，说明<strong>炸板不等于派发</strong>。</li>
+</ul>
+<h3 id="16-百日新高趋势资金方向">1.6 百日新高（趋势资金方向）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#16-百日新高趋势资金方向" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>35 只创新高，前排：ST创意 +19.44%、<strong>常山北明 +10.01%、证通电子 +10.01%</strong>、华致酒行 +8.80%、山东威达 +8.15%、绿盟科技、中原环保、三未信安、黑芝麻、飞利信。创新高的结构几乎全部落在<strong>华为链 + 算力 + 部分消费</strong>，与涨停结构同向。</p>
+<h3 id="17-主线对照预案的稀土-vs-市场的算力">1.7 主线对照：预案的稀土 vs 市场的算力<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#17-主线对照预案的稀土-vs-市场的算力" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>方向</th><th>今日事实</th><th>预案处理</th></tr></thead><tbody><tr><td>稀土永磁（R2 唯一主线，formation 第 1 天）</td><td>000831 +3.36%、600111 -0.31%、600259 -2.60%、600206 -0.69%；涨停仅 1-2 家；15:00 板块中位未进热榜前列</td><td><strong>execution_pool 两只（12% 上限）</strong>，条件单未触发</td></tr><tr><td>华为算力 / 昇腾 / 东数西算</td><td>拓维 +10.00%（5 板）、证通 +10.01%（6 板）、常山 +10.01%（一字 5 板）、光迅 +10.00%（4 板）；11:30 截面昇腾中位 +6.08%、盘古 +4.70%、云计算 +4.04%；连板网：华为概念 20 家、算力 15 家涨停；新闻桶 222 条</td><td><strong>全部 watch_pool、权重 0、无升位条件</strong></td></tr><tr><td>机器人 / 商业航天（同族扩散）</td><td>北特 +2.87%、三花 -0.82%；连板网机器人 7 家（天创 4 板）、商业航天 5 家（波导 2 板）</td><td>观察票，无仓位</td></tr></tbody></table></div>
+<p><strong>龙头断板情况</strong>：稀土龙一 000831 未断（收 +3.36%、日内高 46.50），但<strong>容量核 600111、候补 600259 双双收绿</strong>——板块内部没有形成合力，这正是预案并列条件”前排两只红盘”始终不成立的原因。算力方向则是<strong>四核全封、梯队继续向上扩张</strong>（涨停数 13:30 73 → 15:00 89）。</p>
+<h3 id="18-人气与关注信号人气潜力核心">1.8 人气与关注信号（人气=潜力核心）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#18-人气与关注信号人气潜力核心" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>同花顺热股 top10</strong>（盘前信号日 12/01）：榜单里我们池内只命中少数，说明人气榜与我们池的交集偏窄——这是选票源问题，11/27 已记过（用单日热榜不用 90 日持续人气）。</li>
+<li><strong>东财飙升榜 top10</strong>（当日盘前抓取）：见 <code>attention_signals.json</code>，用于找”突现”标的；今日榜面无我方核心票。</li>
+<li><strong>90 日持续人气 top</strong>：亨通光电（200 天在榜）、中际旭创（199 天）、兆易创新（186 天）——光通信/半导体长线人气仍在，今日光迅 4 板与此同源。</li>
+<li><strong>缺口</strong>：东财人气正式榜 <code>today.dc_renqi_top</code> 为空（0 条），今日名次无法回补；本节只作方向参考，不构成选票结论。</li>
+</ul>
+<h3 id="19-公开收盘参考连板网对照">1.9 公开收盘参考（连板网）对照<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#19-公开收盘参考连板网对照" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>使用固定日页 <code>https://lianban.net/days/2026-12-02.html</code>（18:01:35 抓取，页面自标”今更新 18:00”）。人工入口：<code>https://lianban.net/today.html</code>、<code>https://lianban.net/mainline.html</code>（只作入口，不作数据日证明）。</li>
+<li><strong>对齐</strong>：炸板 29、炸板率 25.4%（昨 36.9%）、最高板 6（+1）、连板 12、上证 +0.40%/科创50 +1.90%/北证50 +2.53%、昨涨停今中位 +2.0%/翻红 62%。</li>
+<li><strong>分歧 1</strong>：网站”跌停 0”，本地复核 1（科蓝软件封死 -19.95%）。</li>
+<li><strong>分歧 2</strong>：网站标”情绪周期 高潮期 83°“。我们 12/1 才判退潮第 1 天，今天是一天修复；<strong>把单日修复直接升格为高潮期，本报告不采纳该标签</strong>——修复 ≠ 新周期启动，要看明日晋级率与昨板溢价能不能连续两天为正。</li>
+<li><strong>分歧 3</strong>：网站主线分类”华为概念 20 家 / 算力 15 家”是它的板块口径，我们只能用四只核心涨停 + 222 条相关新闻交叉确认，无法独立验证 20/15 的全样本。</li>
+<li><strong>采纳</strong>：只采纳”算力是今日最强竞争方向”这一条竞争格局判断，<strong>不把网站阶段映射成固定打法或仓位</strong>。</li>
+</ul>
+<h3 id="110-盘中轮次回放当时能看到什么">1.10 盘中轮次回放（当时能看到什么）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#110-盘中轮次回放当时能看到什么" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>轮次</th><th>当时证据</th><th>当时判断</th><th>事后裁决</th></tr></thead><tbody><tr><td>09:30</td><td>上涨 3802/下跌 1450（up_ratio 0.68）；昇腾中位 +2.21%、国资云 +1.12%；涨停 14；000831 43.62、600111 35.04</td><td>只做价格触发对照（“已触发”），不判方向；并列条件按 12/1 口径校验</td><td><strong>当时证据不足 ≠ 判断错误</strong>：广度 68% 已可见，但系统没有”广度修复→升位”的规则</td></tr><tr><td>11:30</td><td>上涨 3450/1935（0.6175）；昇腾 +6.08%、盘古 +4.70%、云计算 +4.04%；涨停 54；600111 跌破 34.67</td><td>P2 明写”钱不在稀土在算力”，判两稀土”当日证伪/放弃”</td><td><strong>方向判断正确、定性错误</strong>（价格证伪 ≠ 环境证伪）</td></tr><tr><td>13:30</td><td>上涨 4034/1372（0.722）；涨停 73、最高板 6；000831 44.15 回到确认价上方</td><td>未对 11:30 的”证伪”做复核</td><td><strong>后来条件改变</strong>：000831 已满足”重上 43.69”，缺的是复核机制</td></tr><tr><td>15:00</td><td>截面 valid 2903（覆盖降级，up_ratio 0.3658 不可用）；涨停 89、炸板率 24.58%</td><td>只作收盘定位</td><td>广度改用 Tushare 全量（3803/1598）</td></tr></tbody></table></div>
+<p>结论：<strong>9:30 起证据就指向修复与算力，系统到 11:30 才用文字写出来，且写成”证伪稀土”而不是”升位算力”</strong>。这是能力缺口，不是记录缺失。</p>
+<hr/>
+<h2 id="二执行池表现计划-vs-实际">二、执行池表现（计划 vs 实际）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#二执行池表现计划-vs-实际" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>代码</th><th>名称</th><th>计划仓位</th><th>实际仓位</th><th>今日涨跌</th><th>计划买区</th><th>首触买区</th><th>触价情景</th><th>实际成交</th></tr></thead><tbody><tr><td>000831.SZ</td><td>中国稀土</td><td>6%</td><td>0%</td><td><strong>+3.36%</strong>（收 44.95）</td><td>43.27–44.14</td><td>09:30 @43.62</td><td>+3.05%</td><td><strong>未成交</strong></td></tr><tr><td>600111.SH</td><td>北方稀土</td><td>6%</td><td>0%</td><td><strong>-0.31%</strong>（收 35.72）</td><td>34.67–35.73</td><td>09:30 @35.04</td><td>+1.94%</td><td><strong>未成交</strong></td></tr></tbody></table></div>
+<ul>
+<li><strong>000831</strong>：09:30 即进买区，09:50 44.29 站上确认价 43.69——但<strong>并列条件”稀土前排至少两只红盘”从未成立</strong>（09:50 北方 -0.33%、中稀有色 -1.74%）。日内最低 42.00（低于止损 42.14 但当日新仓不可卖），收盘回到 44.95、日内最高 46.50。</li>
+<li><strong>600111</strong>：09:30 35.04 在买区内、09:40 35.30 短暂站上确认价 35.20；11:00 跌破买区下沿至 34.51（最低），14:30 反抽 36.18，收 35.72。</li>
+<li><strong>结果</strong>：两票均触价、均未同时满足条件 → <strong>按预案规则不成交</strong>。这是 12/01 错题修正（“触价≠入场”）第一次真正执行到位。</li>
+<li><strong>执行链故障</strong>：<code>data/execution/20261202</code> 不存在；P2 报告 watcher 全天 407 次报错、按 <code>data/runtime/watchlist_plan_20261202.json</code> 找预案（真实在 <code>data/plans/20261202/</code>）→ 即使条件成立也不会下单。<strong>fills=0 是故障，不是策略回避。</strong></li>
+</ul>
+<h3 id="21-p1--p2-修订验证t3-observe-only">2.1 P1 / P2 修订验证（T3 observe-only）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#21-p1--p2-修订验证t3-observe-only" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>来源</th><th>对象</th><th>判断</th><th>实际</th><th>结论</th></tr></thead><tbody><tr><td>P1</td><td>—</td><td><code>timeout_no_amendment</code>（09:28:51 启动、09:29:25 首写，超硬截止）</td><td>竞价 000831 43.98(+1.13%)、600111 35.84(+0.03%)，均落 in_expected</td><td><strong>无判断可验证</strong>（不计正确/错误）</td></tr><tr><td>P2</td><td>000831</td><td>”买点当日证伪、高开冲高无承接”</td><td>13:30 44.15 → 14:30 45.67（高 46.50）→ 收 44.95</td><td><strong>错</strong>（下午直接推翻）</td></tr><tr><td>P2</td><td>600111</td><td>”跌破买区、当日放弃”</td><td>14:30 36.18 → 收 35.72 回买区</td><td><strong>错</strong>（动作对、定性过头）</td></tr><tr><td>P2</td><td>002261 拓维</td><td>”钱在算力，5 板不追、不 promote”</td><td>0 开板收 +10.00%，封单 4.59 亿</td><td><strong>部分</strong>（方向对、错过）</td></tr><tr><td>P2</td><td>002281 光迅</td><td>”4 板封单薄、不 promote”</td><td>炸 1 次后回封 +10.00%</td><td><strong>部分</strong>（方向对、错过）</td></tr></tbody></table></div>
+<hr/>
+<h2 id="二之二滚动持仓生命周期前-5-交易日窗口-11261202">二之二、滚动持仓生命周期（前 5 交易日，窗口 11/26→12/02）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#二之二滚动持仓生命周期前-5-交易日窗口-11261202" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<blockquote>
+<p>引擎口径：<code>chzl_kg/投研交易/持仓复盘/rolling/20261202.json</code>，<strong>simulated=true</strong>（无真实成交记录）。引擎按”低吸=开盘即买”推演入场，与今日预案的并列条件不等价；<code>002197</code> 不在 12/01 预案任何池却被登记为打板入场（串票，已记 error_case_20261202_005）。</p>
+</blockquote>
+<p><strong>① 已实现</strong>：窗口内已离场 1 笔——国芳集团（11/26 开仓 10.81 → 11/27 止盈 11.71，<strong>+8.33%</strong>，take_profit_hit）。已实现胜率 100%、均值 +8.33%（样本 1，不具统计意义）。</p>
+<p><strong>② 持仓中（模拟口径）</strong>：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>代码</th><th>名称</th><th>开仓日</th><th>成本</th><th>通道</th><th>最新标记</th></tr></thead><tbody><tr><td>300308.SZ</td><td>中际旭创</td><td>20261130</td><td>510.99</td><td>低吸</td><td><strong>-3.21%</strong></td></tr><tr><td>002371.SZ</td><td>北方华创</td><td>20261130</td><td>559.97</td><td>低吸</td><td>+1.15%</td></tr><tr><td>003021.SZ</td><td>兆威机电</td><td>20261201</td><td>92.99</td><td>打板</td><td>-0.73%</td></tr><tr><td>002371.SZ</td><td>北方华创</td><td>20261201</td><td>579.98</td><td>低吸</td><td><strong>-2.34%</strong></td></tr><tr><td>002197.SZ</td><td>证通电子</td><td>20261202</td><td>10.33</td><td>打板</td><td>串票，不计</td></tr><tr><td>000831.SZ</td><td>中国稀土</td><td>20261202</td><td>43.98(模拟)</td><td>低吸</td><td>实际未成交，不计</td></tr><tr><td>600111.SH</td><td>北方稀土</td><td>20261202</td><td>35.84(模拟)</td><td>低吸</td><td>实际未成交，不计</td></tr></tbody></table></div>
+<p><strong>③ 卖不出去明细</strong>：<code>blocked_count = 0</code>、<code>blocked_extra_loss_pp = 0</code>——窗口内<strong>没有跌停封死阻塞</strong>（今日全市场仅 1 只跌停、且非我方池）。真正的问题是”该买没买”（见 missed_alpha），不是”卖不出去”。</p>
+<hr/>
+<h2 id="三观察池追踪16-只--1201-遗留-34-只">三、观察池追踪（16 只 + 12/01 遗留 34 只）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#三观察池追踪16-只--1201-遗留-34-只" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="31-t0-全量今日-watch_pool">3.1 T0 全量（今日 watch_pool）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#31-t0-全量今日-watch_pool" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>代码</th><th>名称</th><th>今日</th><th>成交(亿)</th><th>题材 / 备注</th></tr></thead><tbody><tr><td>002261.SZ</td><td>拓维信息</td><td><strong>+10.00%</strong></td><td>90.12</td><td>华为昇腾：5 板封死、封单 4.59 亿、龙虎榜净买 +3.58 亿</td></tr><tr><td>002197.SZ</td><td>证通电子</td><td><strong>+10.01%</strong></td><td>27.29</td><td>华为算力：6 板、开板 6 次、龙虎榜净卖 -1.07 亿</td></tr><tr><td>000158.SZ</td><td>常山北明</td><td><strong>+10.01%</strong></td><td>6.02</td><td>华为算力：一字 5 板、封单 12.75 亿、买不到</td></tr><tr><td>002281.SZ</td><td>光迅科技</td><td><strong>+10.00%</strong></td><td>42.19</td><td>光通信：4 板、龙虎榜净买 +3.03 亿</td></tr><tr><td>000716.SZ</td><td>黑芝麻</td><td><strong>+10.08%</strong></td><td>13.53</td><td>食品饮料：3 板</td></tr><tr><td>600641.SH</td><td>先导基电</td><td>+5.45%</td><td>55.76</td><td>半导体设备</td></tr><tr><td>603373.SH</td><td>安邦护卫</td><td>+5.36%</td><td>4.06</td><td>安防服务：高位分歧后回升</td></tr><tr><td>603061.SH</td><td>金海通</td><td>+4.37%</td><td>17.14</td><td>半导体设备</td></tr><tr><td>603009.SH</td><td>北特科技</td><td>+2.87%</td><td>12.36</td><td>人形机器人</td></tr><tr><td>600330.SH</td><td>天通股份</td><td>+1.91%</td><td>11.76</td><td>稀土永磁</td></tr><tr><td>000636.SZ</td><td>风华高科</td><td>+1.11%</td><td>64.51</td><td>MLCC</td></tr><tr><td>600206.SH</td><td>有研新材</td><td>-0.69%</td><td>50.37</td><td>稀土永磁</td></tr><tr><td>002050.SZ</td><td>三花智控</td><td>-0.82%</td><td>19.60</td><td>人形机器人</td></tr><tr><td>603739.SH</td><td>蔚蓝生物</td><td>-1.43%</td><td>4.69</td><td>合成生物：三连板后无接力</td></tr><tr><td>600259.SH</td><td>中稀有色</td><td>-2.60%</td><td>17.77</td><td>稀土永磁：容量核走弱</td></tr><tr><td>605033.SH</td><td>美邦股份</td><td>-2.72%</td><td>1.06</td><td>农化制品：流动性差</td></tr></tbody></table></div>
+<ul>
+<li>统计：均值 <strong>+3.93%</strong>、中位 <strong>+3.62%</strong>、红盘 <strong>11/16（68.8%）</strong>、涨停 <strong>5 只（31.2%）</strong>。</li>
+<li>分组：华为算力/昇腾 3 只均值 <strong>+10.0%</strong>；光通信 +10.0%；食品饮料 +10.08%；半导体设备 +4.91%；稀土永磁 3 只均值 <strong>-0.46%</strong>（内部撕裂）。</li>
+<li><strong><code>expected_direction</code> 16 只全未写</strong> → 兑现率不适用，改用红盘率/涨停率替代。</li>
+</ul>
+<h3 id="32-两池同基准对照">3.2 两池同基准对照<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#32-两池同基准对照" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>口径</th><th>数值</th><th>说明</th></tr></thead><tbody><tr><td>观察池等权（昨收→收盘）</td><td><strong>+3.93%</strong></td><td>16 只</td></tr><tr><td>执行池触价情景（首触买区→收盘）</td><td>+2.50%</td><td>2 只，0.06+0.06</td></tr><tr><td>执行池实际</td><td><strong>0.00%</strong></td><td>未成交，不虚构成交收益</td></tr><tr><td><strong>missed_alpha</strong></td><td><strong>3.93pp</strong></td><td>观察池 − 执行池实际</td></tr><tr><td>对市场中位 alpha</td><td>+3.03pp</td><td>3.93 − 0.90</td></tr></tbody></table></div>
+<p><strong>最大遗漏</strong>：华为算力四票（拓维/证通/常山/光迅）全部在 watch_pool、全部涨停、权重 0。这不是边角机会，是当日最强梯队。</p>
+<h3 id="33-t11201-观察池--今日">3.3 T+1（12/01 观察池 → 今日）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#33-t11201-观察池--今日" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>34 只遗留观察票：均值 <strong>+3.98%</strong>、中位 <strong>+3.24%</strong>、红盘 <strong>29/34</strong>、再涨停 <strong>6</strong>。</li>
+<li>结论：12/1 那份观察池的质量其实不差（次日普涨），问题在”观察→执行”的升位机制。</li>
+</ul>
+<h3 id="34-t51125-观察池--今日5-个交易日累计">3.4 T+5（11/25 观察池 → 今日，5 个交易日累计）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#34-t51125-观察池--今日5-个交易日累计" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>30 只：均值 <strong>+13.13%</strong>、中位 <strong>+13.85%</strong>、红盘 <strong>28/30</strong>。单一不复权口径累计，窗口内无拆分除权票。</li>
+<li>说明：11 月下旬的观察池选股方向是有效的（多为科技/AI 硬件链），收益主要来自 β 与趋势延续。</li>
+</ul>
+<hr/>
+<h2 id="四错题本5-条4-条复发">四、错题本（5 条，4 条复发）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#四错题本5-条4-条复发" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>#</th><th>类别</th><th>标题</th><th>复发</th><th>上一条规则今天执行了吗</th></tr></thead><tbody><tr><td>001</td><td>主线识别/单日涨跌否决多日资金</td><td>T-1 算力资金负 → 压成 watch，只给稀土执行权；今日算力四票全涨停</td><td><strong>是</strong>（prior 20261127_003）</td><td><strong>否</strong>（D1 <code>corrections_applied</code> 无此条）</td></tr><tr><td>002</td><td>复盘归因/P2 环境证伪被当成价格证伪</td><td>11:30 判”当日证伪”的两只稀土下午均收回并创新高</td><td>否</td><td>—</td></tr><tr><td>003</td><td>预案执行/P1断档</td><td>P1 再次 timeout（09:28:51 启动、09:29:25 首写）</td><td><strong>是</strong>（prior 20261201_001）</td><td><strong>否</strong></td></tr><tr><td>004</td><td>执行链/监控守护</td><td>watcher 407 次报错 + 预案路径错 → 触价零订单</td><td><strong>是</strong>（prior 20261130_001）</td><td><strong>否</strong></td></tr><tr><td>005</td><td>复盘数据事故/引擎虚拟成交</td><td>滚动引擎把条件单记成开仓、002197 串票入场</td><td><strong>是</strong>（prior 20261125_001）</td><td>引擎属 E2，未修</td></tr></tbody></table></div>
+<ul>
+<li><code>logic_corrections_summary</code>：今日 5 条、复发 4 条、<code>correction_not_applied</code> 3 条；最高复发类别 = 主线识别/单日资金 + 执行链。</li>
+<li><strong>唯一正面</strong>：12/01 的”触价≠入场”今天被 D1 adopted 且<strong>实际执行</strong>（两票触价但没成交）。快回路在”规则”这一层是通的，断在”方向判据”和”执行链路”两层。</li>
+<li>已落盘：<code>data/corrections/2026-W49/error_case_20261202_001..005.md</code>。只沉淀、不改 skill。</li>
+</ul>
+<hr/>
+<h2 id="五席位与资金龙虎榜-1730-后">五、席位与资金（龙虎榜 17:30 后）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#五席位与资金龙虎榜-1730-后" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>全量：<code>top_list</code> <strong>87 行 / 74 只个股</strong>上榜，<code>top_inst</code> <strong>870 条席位记录</strong>；<strong>执行池 0 只上榜</strong>（稀土两只都不在榜），<strong>观察池 5 只上榜</strong>。</li>
+<li>自选股上榜明细：</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>个股</th><th>方向</th><th>净额(亿)</th><th>窗口</th><th>今日</th></tr></thead><tbody><tr><td>拓维信息</td><td>净买</td><td><strong>+3.58</strong></td><td>当日单日</td><td>+10.00%</td></tr><tr><td>光迅科技</td><td>净买</td><td><strong>+3.03</strong></td><td>当日单日</td><td>+10.00%</td></tr><tr><td>常山北明</td><td>净买</td><td>+0.92</td><td>连续三日累计</td><td>+10.01%</td></tr><tr><td>黑芝麻</td><td>净买</td><td>+0.63</td><td>连续三日累计</td><td>+10.08%</td></tr><tr><td>证通电子</td><td>净卖</td><td><strong>-1.07</strong></td><td>当日单日</td><td>+10.01%</td></tr></tbody></table></div>
+<ul>
+<li>读法：<strong>拓维/光迅是当日真金白银净买</strong>，属主线合力；<strong>证通 6 板但当日净卖 1.07 亿</strong>，是”高度最高、质量最差”的典型——明日它若开板，不要用”最高标”来救它。常山/黑芝麻是三日累计口径，不能与单日净额相加或排序。</li>
+<li>板块聚合见 <code>data/reports/20261202/dragon_tiger.json#board_agg</code>。席位标签只按营业部名称匹配，未核主体身份。</li>
+</ul>
+<hr/>
+<h2 id="六r6-反证兑现--preferences">六、R6 反证兑现 + preferences<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#六r6-反证兑现--preferences" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="61-r6-反证40-条--21-只">6.1 R6 反证（40 条 / 21 只）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#61-r6-反证40-条--21-只" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>兑现（跑输市场中位 +0.90%）<strong>11</strong>、部分（跑赢中位未涨停）<strong>9</strong>、未兑现（涨停）<strong>1</strong>，兑现率 <strong>52.4%</strong>（分母为有价格的 21 只）。</li>
+<li>口径说明：R6 多数反证是”保留观察/撤销某假设”的软提示，<strong>价格涨停不等于反证全错</strong>，不因此否定合规硬否决。</li>
+<li>硬否决 2 只：宁科生物 -1.64%（未启动 ✓）、通化金马 +2.99%（未涨停、未启动 ✓）——两条硬否决今日均未被市场否证。</li>
+</ul>
+<h3 id="62-preferences-兑现率池级">6.2 preferences 兑现率（池级）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#62-preferences-兑现率池级" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>规则</th><th>触发</th><th>合规</th><th>说明</th></tr></thead><tbody><tr><td>触价≠入场</td><td>2</td><td>2</td><td>两票触价、条件不成立、未记成交</td></tr><tr><td>龙头优先</td><td>2</td><td>1</td><td>000831 龙一 ✓；600111 为龙二容量核（预案已标注 core_largecap）</td></tr><tr><td>一字不追</td><td>1</td><td>1</td><td>常山一字 5 板全程 watch</td></tr><tr><td>市值 20 亿硬线</td><td>0</td><td>—</td><td>执行池流通 461.5 亿 / 1295 亿</td></tr><tr><td>-5% 换仓线</td><td>0</td><td>—</td><td>无持仓、无成交</td></tr></tbody></table></div>
+<p>状态 <code>degraded_only_pool_level</code>：无逐笔成交，不能做”触发后收益 vs 未触发”对照。</p>
+<hr/>
+<h2 id="七板块三问--四分归因--明日关注">七、板块三问 + 四分归因 + 明日关注<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#七板块三问--四分归因--明日关注" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="71-该纳入没纳入的华为算力--昇腾--东数西算">7.1 该纳入没纳入的：华为算力 / 昇腾 / 东数西算<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#71-该纳入没纳入的华为算力--昇腾--东数西算" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>证据</strong>：四核全涨停（拓维 5 板 0 开板、证通 6 板、常山一字 5 板、光迅 4 板）；11:30 截面昇腾中位 +6.08%、盘古 +4.70%；连板网 华为概念 20 家 / 算力 15 家涨停；新闻桶 222 条。</li>
+<li><strong>为什么没预判到</strong>：R2 把 T-1 的”算力概念 -141.44 亿、算力租赁 -32.25 亿、光模块 -101.88 亿”当成方向否决；R1 只给”震荡分化”，没给”退潮次日修复”的剧本位。09:30 上涨占比 0.68 时，系统仍按 12/1 的退潮口径校验条件。</li>
+<li><strong>归因</strong>：<strong>系统漏做</strong>（方向判据错，已 11/27 同款复发）。</li>
+<li><strong>修的方向</strong>：早盘 09:30–10:00 加”昨日主线是否修复”判定：昨涨停池溢价 > 0 且前日主线核心 30 分钟不破前收 → 允许 ≤5% 观察仓试错；T-1 单日资金只做排序先验，不做否决。</li>
+</ul>
+<h3 id="72-纳入却表现差的稀土永磁">7.2 纳入却表现差的：稀土永磁<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#72-纳入却表现差的稀土永磁" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><strong>证据</strong>：000831 +3.36%（日内高 46.50 / 低 42.00）、600111 -0.31%、600259 -2.60%、600206 -0.69%；板块涨停 1-2 家，没有扩散。</li>
+<li><strong>为什么选错</strong>：龙一身位判断是对的（000831 是稀土最强、也是全市场最陡的先锋），错在<strong>把 formation 第 1 天的簇当成第二天就会扩散</strong>；容量核 600111 从竞价起就跟不上，“前排两只红盘”这个条件本身就是板块未扩散的自动探测器——它不成立，就等于告诉你不该买。</li>
+<li><strong>归因</strong>：<strong>价格成立 / 环境（板块内扩散）不成立</strong>。不是方向错，是”方向正确但尚未成形”被当成”已成形”。</li>
+</ul>
+<h3 id="73-做对的仓位-12--条件单--不追一字高位">7.3 做对的：仓位 12% + 条件单 + 不追一字/高位<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#73-做对的仓位-12--条件单--不追一字高位" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>常山一字根本买不到（20.33 开盘=最高=收盘）；拓维/证通 5-6 板若追，收盘虽涨停但证通全天开板 6 次、当日龙虎榜净卖 1.07 亿，次日溢价风险高。</li>
+<li><strong>今日 89 涨停是普涨 β，追高不等于胜率</strong>。仓位克制在修复日会显得保守（错过 +3.93% 的池级 alpha），但把”未扩散板块不开仓”这条守住了，是结构性的对。</li>
+</ul>
+<h3 id="74-票级四分归因为什么没吃到">7.4 票级四分归因（为什么没吃到）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#74-票级四分归因为什么没吃到" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>桶</th><th>案例</th><th>证据</th><th>可交易</th></tr></thead><tbody><tr><td>系统漏做</td><td>华为算力四票全在 watch、零权重</td><td>R2 只给一条主线；09:30 广度 0.68 可见修复却无升位规则</td><td>是</td></tr><tr><td>门禁拦截</td><td>常山一字 5 板；拓维/证通 5-6 板</td><td>一字买不到 + 高位接力纪律主动拦下</td><td>主动选择</td></tr><tr><td>价格不成立</td><td>000831 / 600111 条件未同时成立</td><td>触价但板块条件不成立；机械成交 +3.05% / +1.94%</td><td>否</td></tr><tr><td>事后噪声</td><td>蔚蓝生物 -1.43%、美邦股份 -2.72%</td><td>低流动性旧题材，非当日扩散</td><td>否</td></tr></tbody></table></div>
+<h3 id="75-明日关注含反向剧本">7.5 明日关注（含反向剧本）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#75-明日关注含反向剧本" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ol>
+<li><strong>算力主线的维持度</strong>：拓维（5 板，封单 4.59 亿）与常山（一字 5 板，封单 12.75 亿）明日能否给分歧承接；若拓维开板后 30 分钟不能回封、且板块涨停数跌破 15 家，则今日只是单日资金回流。<strong>证通 6 板但当日净卖、封单 605 万，不作接力标的。</strong></li>
+<li><strong>昨日涨停池溢价能不能连续第二天为正</strong>：今日 +2.5%/翻红 63%；明日若仍 >0，修复延续；若转负，今日当一日反抽处理。这是比任何标签都硬的判据。</li>
+<li><strong>稀土是否二次扩散</strong>：000831 今日日内高 46.50 后收 44.95，明日看能否站稳 45 上方并带动 600111 回红；若只有龙一独自红，这条线按”单票行情”处理，不给板块权重。</li>
+<li><strong>反向剧本（B 计划）</strong>：若开盘广度转弱（&lt;0.45）且算力高标集体低开破前收 → 今日属”政策/情绪单日脉冲”，当日只做低位首板、不接任何 4 板以上；把仓位压回 5% 以内。</li>
+<li><strong>补数据的两个洞</strong>：P1 竞价校准（连续 timeout）与 watcher 预案路径——<strong>这两个不修，明天再好判断也下不了单</strong>。</li>
+</ol>
+<hr/>
+<h2 id="八数据健康与缺口">八、数据健康与缺口<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#八数据健康与缺口" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>项</th><th>状态</th></tr></thead><tbody><tr><td>收盘价</td><td>Tushare <code>daily</code> 不复权 5575 只（T0 15:30 可用）</td></tr><tr><td>涨停/跌停</td><td><code>stk_limit + daily</code> 逐票复核：涨停 89、跌停 1；<code>limit_list_d</code> 漏 4/1</td></tr><tr><td>龙虎榜</td><td>complete：<code>top_list</code> 87 行 / 74 只、<code>top_inst</code> 870 条席位</td></tr><tr><td>盘中新闻</td><td>complete：XTick 4669 条，09:15–17:30 内 2850 条；走 HTTP fallback（MCP 未用）</td></tr><tr><td>执行流水</td><td><strong>unavailable</strong>：<code>data/execution/20261202</code> 不存在；watcher 407 次报错、预案路径错</td></tr><tr><td>研究健康度</td><td><code>orchestrator_status=partial</code>，R2–R6 confidence 为 null、R7 0.2625；预案 status=degraded</td></tr><tr><td>观察池规模</td><td>16 只 &lt; 20 → 统计意义弱（已用 12/01 遗留 34 只补 T+1 对照）</td></tr><tr><td>人气榜</td><td>东财人气 <code>dc_renqi_top</code> 空（0 条），今日名次不可回补；用同花顺热股 + 飙升榜替代</td></tr><tr><td>滚动引擎</td><td>simulated；002197 串票；000831/600111 模拟开仓 ≠ 实际成交</td></tr><tr><td>事件日历</td><td><code>catalyst_calendar</code> 20261202 缺失（宏观窗口未核，D1 已在 meta 标注）</td></tr></tbody></table></div>
+<blockquote>
+<p>本报告与机器数据同源：<code>data/reports/20261202/E1_data.json</code>、<code>observation_tracking.json</code>、<code>dragon_tiger.json</code>、<code>intraday_news.json</code>。滚动持仓：<code>chzl_kg/投研交易/持仓复盘/rolling/20261202.md</code>。</p>
+</blockquote></div></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>关系图谱</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc"><button type="button" class="toc-header" aria-controls="toc-703" aria-expanded="true"><h3>目录</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-0" class="toc-content overflow"><li class="depth-0"><a href="#2026-12-02周三复盘--退潮次日修复涨停-89跌停-1中位-090钱全去了华为算力" data-for="2026-12-02周三复盘--退潮次日修复涨停-89跌停-1中位-090钱全去了华为算力">2026-12-02（周三）复盘 · 退潮次日修复：涨停 89、跌停 1、中位 +0.90%，钱全去了华为算力</a></li><li class="depth-1"><a href="#结论先说" data-for="结论先说">结论先说</a></li><li class="depth-1"><a href="#一市场总结全市场不只看自己的池" data-for="一市场总结全市场不只看自己的池">一、市场总结（全市场，不只看自己的池）</a></li><li class="depth-2"><a href="#11-指数与成交" data-for="11-指数与成交">1.1 指数与成交</a></li><li class="depth-2"><a href="#12-广度与涨跌停用分布替代涨跌停计数" data-for="12-广度与涨跌停用分布替代涨跌停计数">1.2 广度与涨跌停（用分布替代涨跌停计数）</a></li><li class="depth-2"><a href="#13-连板天梯与晋级情绪唯一硬指标" data-for="13-连板天梯与晋级情绪唯一硬指标">1.3 连板天梯与晋级（情绪唯一硬指标）</a></li><li class="depth-2"><a href="#14-昨日涨停池今日表现接力赚钱效应" data-for="14-昨日涨停池今日表现接力赚钱效应">1.4 昨日涨停池今日表现（接力赚钱效应）</a></li><li class="depth-2"><a href="#15-亏钱效应炸板大面跌停" data-for="15-亏钱效应炸板大面跌停">1.5 亏钱效应：炸板、大面、跌停</a></li><li class="depth-2"><a href="#16-百日新高趋势资金方向" data-for="16-百日新高趋势资金方向">1.6 百日新高（趋势资金方向）</a></li><li class="depth-2"><a href="#17-主线对照预案的稀土-vs-市场的算力" data-for="17-主线对照预案的稀土-vs-市场的算力">1.7 主线对照：预案的稀土 vs 市场的算力</a></li><li class="depth-2"><a href="#18-人气与关注信号人气潜力核心" data-for="18-人气与关注信号人气潜力核心">1.8 人气与关注信号（人气=潜力核心）</a></li><li class="depth-2"><a href="#19-公开收盘参考连板网对照" data-for="19-公开收盘参考连板网对照">1.9 公开收盘参考（连板网）对照</a></li><li class="depth-2"><a href="#110-盘中轮次回放当时能看到什么" data-for="110-盘中轮次回放当时能看到什么">1.10 盘中轮次回放（当时能看到什么）</a></li><li class="depth-1"><a href="#二执行池表现计划-vs-实际" data-for="二执行池表现计划-vs-实际">二、执行池表现（计划 vs 实际）</a></li><li class="depth-2"><a href="#21-p1--p2-修订验证t3-observe-only" data-for="21-p1--p2-修订验证t3-observe-only">2.1 P1 / P2 修订验证（T3 observe-only）</a></li><li class="depth-1"><a href="#二之二滚动持仓生命周期前-5-交易日窗口-11261202" data-for="二之二滚动持仓生命周期前-5-交易日窗口-11261202">二之二、滚动持仓生命周期（前 5 交易日，窗口 11/26→12/02）</a></li><li class="depth-1"><a href="#三观察池追踪16-只--1201-遗留-34-只" data-for="三观察池追踪16-只--1201-遗留-34-只">三、观察池追踪（16 只 + 12/01 遗留 34 只）</a></li><li class="depth-2"><a href="#31-t0-全量今日-watch_pool" data-for="31-t0-全量今日-watch_pool">3.1 T0 全量（今日 watch_pool）</a></li><li class="depth-2"><a href="#32-两池同基准对照" data-for="32-两池同基准对照">3.2 两池同基准对照</a></li><li class="depth-2"><a href="#33-t11201-观察池--今日" data-for="33-t11201-观察池--今日">3.3 T+1（12/01 观察池 → 今日）</a></li><li class="depth-2"><a href="#34-t51125-观察池--今日5-个交易日累计" data-for="34-t51125-观察池--今日5-个交易日累计">3.4 T+5（11/25 观察池 → 今日，5 个交易日累计）</a></li><li class="depth-1"><a href="#四错题本5-条4-条复发" data-for="四错题本5-条4-条复发">四、错题本（5 条，4 条复发）</a></li><li class="depth-1"><a href="#五席位与资金龙虎榜-1730-后" data-for="五席位与资金龙虎榜-1730-后">五、席位与资金（龙虎榜 17:30 后）</a></li><li class="depth-1"><a href="#六r6-反证兑现--preferences" data-for="六r6-反证兑现--preferences">六、R6 反证兑现 + preferences</a></li><li class="depth-2"><a href="#61-r6-反证40-条--21-只" data-for="61-r6-反证40-条--21-只">6.1 R6 反证（40 条 / 21 只）</a></li><li class="depth-2"><a href="#62-preferences-兑现率池级" data-for="62-preferences-兑现率池级">6.2 preferences 兑现率（池级）</a></li><li class="depth-1"><a href="#七板块三问--四分归因--明日关注" data-for="七板块三问--四分归因--明日关注">七、板块三问 + 四分归因 + 明日关注</a></li><li class="depth-2"><a href="#71-该纳入没纳入的华为算力--昇腾--东数西算" data-for="71-该纳入没纳入的华为算力--昇腾--东数西算">7.1 该纳入没纳入的：华为算力 / 昇腾 / 东数西算</a></li><li class="depth-2"><a href="#72-纳入却表现差的稀土永磁" data-for="72-纳入却表现差的稀土永磁">7.2 纳入却表现差的：稀土永磁</a></li><li class="depth-2"><a href="#73-做对的仓位-12--条件单--不追一字高位" data-for="73-做对的仓位-12--条件单--不追一字高位">7.3 做对的：仓位 12% + 条件单 + 不追一字/高位</a></li><li class="depth-2"><a href="#74-票级四分归因为什么没吃到" data-for="74-票级四分归因为什么没吃到">7.4 票级四分归因（为什么没吃到）</a></li><li class="depth-2"><a href="#75-明日关注含反向剧本" data-for="75-明日关注含反向剧本">7.5 明日关注（含反向剧本）</a></li><li class="depth-1"><a href="#八数据健康与缺口" data-for="八数据健康与缺口">八、数据健康与缺口</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>反向链接</h3><ul id="list-0" class="overflow"><li><a href="../../未命名.base" class="internal">未命名</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v5.0.0</a> © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer></div></div></body><script src="../../static/resource-after-e13fffa1.js" type="application/javascript" data-persist="true"></script><script src="../../static/resource-after-8b336f9a.js" type="application/javascript" data-persist="true"></script><script src="../../static/resource-after-baba652b.js" type="application/javascript" data-persist="true"></script><script src="../../static/resource-after-509bcb48.js" type="module" data-persist="true"></script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../../postscript-171b89dc.js" type="module" data-persist="true"></script></html>
